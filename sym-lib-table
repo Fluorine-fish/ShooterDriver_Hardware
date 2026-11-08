@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "SeEx") (type "KiCad") (uri "${KIPRJMOD}/libraries/SeEx.kicad_sym") (options "") (descr "Vendored ESC symbols"))
+)
