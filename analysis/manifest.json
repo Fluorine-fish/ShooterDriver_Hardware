@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "project": "VESC_F4_PCB.kicad_pro",
+  "current": "2026-10-21_1156-2",
+  "runs": {
+    "2026-10-20_1806": {
+      "source_hashes": {
+        "VESC_F4_PCB.kicad_sch": "sha256:698671d3687bfab918d4c9283af7c28a6e7b6923e419b5ef20a5c9e65b801d0a",
+        "VESC_F4_PCB.kicad_pcb": "sha256:9732c37867cd081621490a6345db7caeb4599f087175afcdd57d0df064127de4"
+      },
+      "outputs": {
+        "schematic": "schematic.json",
+        "pcb": "pcb.json"
+      },
+      "scripts": {
+        "schematic": "analyze_schematic.py VESC_F4_PCB.kicad_sch"
+      },
+      "generated": "2026-10-20T18:06:06+08:00",
+      "pinned": false
+    },
+    "2026-10-21_1156": {
+      "source_hashes": {
+        "VESC_F4_PCB.kicad_sch": "sha256:b4761e3c72c6572d13189ca22c9f9cba0800e21049535534a111854845e0c1c8"
+      },
+      "outputs": {
+        "schematic": "schematic.json",
+        "pcb": "pcb.json"
+      },
+      "scripts": {
+        "schematic": "analyze_schematic.py VESC_F4_PCB.kicad_sch"
+      },
+      "generated": "2026-10-21T11:56:18+08:00",
+      "pinned": false
+    },
+    "2026-10-21_1156-2": {
+      "source_hashes": {
+        "VESC_F4_PCB.kicad_pcb": "sha256:911a50287c3bb14abd5e90554d6d73978c74c2dfd3387f906a8adb80395e634f"
+      },
+      "outputs": {
+        "schematic": "schematic.json",
+        "pcb": "pcb.json"
+      },
+      "scripts": {
+        "pcb": "analyze_pcb.py VESC_F4_PCB.kicad_pcb"
+      },
+      "generated": "2026-10-21T11:56:18+08:00",
+      "pinned": false
+    }
+  }
+}
