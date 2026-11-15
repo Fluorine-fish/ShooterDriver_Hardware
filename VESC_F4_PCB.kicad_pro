@@ -91,7 +91,28 @@
           "width": 0.762
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "lib_footprint_mismatch|81000000|87450000|1f3477e2-ca23-444a-9eba-0b3ab4aec71f|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|81000000|89100000|56f3ba4e-409a-486a-84c7-45c7ebd5c582|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|81000000|90750000|164b7c0e-228f-4c02-9a5d-312540974f2c|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|81000000|92400000|4a2be43c-6728-4acd-aadd-1d7526498943|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|98650000|94750000|f23b380b-a0ed-42d6-87a5-ee4bce6d4434|00000000-0000-0000-0000-000000000000",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -173,10 +194,10 @@
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
         "min_text_thickness": 0.1,
-        "min_through_hole_diameter": 0.3,
+        "min_through_hole_diameter": 0.2,
         "min_track_width": 0.15,
-        "min_via_annular_width": 0.15,
-        "min_via_diameter": 0.5,
+        "min_via_annular_width": 0.125,
+        "min_via_diameter": 0.45,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -185,7 +206,7 @@
           "td_onpthpad": true,
           "td_onroundshapesonly": false,
           "td_onsmdpad": true,
-          "td_ontrackend": false,
+          "td_ontrackend": true,
           "td_onvia": true
         }
       ],
@@ -504,7 +525,7 @@
       "different_unit_net": "error",
       "duplicate_reference": "error",
       "duplicate_sheet_names": "error",
-      "endpoint_off_grid": "warning",
+      "endpoint_off_grid": "ignore",
       "extra_units": "error",
       "field_name_whitespace": "warning",
       "footprint_filter": "ignore",
@@ -527,7 +548,7 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
+      "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "similar_label_and_power": "warning",
@@ -585,7 +606,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "PCB/V0.1/",
+      "plot": "PCB/V1.02/",
       "specctra_dsn": "",
       "vrml": ""
     },
@@ -714,7 +735,7 @@
         "uuid": "2125993e-230f-4a03-b5a1-3fd838e3a273"
       }
     ],
-    "used_designators": "U11,U15,#PWR26,#PWR99-114,D10,C57-68,R39-42,L3-4,LED2",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
