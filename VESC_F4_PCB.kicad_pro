@@ -60,7 +60,7 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.25,
+          "min_clearance": 0.0,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 2,
@@ -92,22 +92,6 @@
         }
       ],
       "drc_exclusions": [
-        [
-          "lib_footprint_mismatch|81000000|87450000|1f3477e2-ca23-444a-9eba-0b3ab4aec71f|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "lib_footprint_mismatch|81000000|89100000|56f3ba4e-409a-486a-84c7-45c7ebd5c582|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "lib_footprint_mismatch|81000000|90750000|164b7c0e-228f-4c02-9a5d-312540974f2c|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "lib_footprint_mismatch|81000000|92400000|4a2be43c-6728-4acd-aadd-1d7526498943|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
         [
           "lib_footprint_mismatch|98650000|94750000|f23b380b-a0ed-42d6-87a5-ee4bce6d4434|00000000-0000-0000-0000-000000000000",
           ""
@@ -606,7 +590,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "PCB/V1.02/",
+      "plot": "PCB/V1.0.3/",
       "specctra_dsn": "",
       "vrml": ""
     },
